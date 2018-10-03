@@ -56,6 +56,7 @@ Auto-formatting with clang can guarantee conformity with at least indentation an
 AlignTrailingComments: true
 AllowShortIfStatementsOnASingleLine: false
 BreakBeforeBraces: Attach
+MaxEmptyLinesToKeep: 2
 
 UseTab: Never
 IndentWidth: 4
